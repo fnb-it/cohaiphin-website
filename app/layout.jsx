@@ -1,7 +1,7 @@
 import Script from 'next/script';
 import './globals.css';
 
-const GTM_ID = 'GTM-MF3FHNL3';
+const GA_ID = 'G-Z4P9GCR7H4';
 
 export const metadata = {
   title: 'Cô Hai Phin Coffee — Một ly phin, một chuyện Việt',
@@ -21,11 +21,12 @@ export default function RootLayout({ children }) {
             window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
             gtag('js', new Date());
+            gtag('config', '${GA_ID}');
           `}
         </Script>
         <Script
-          id="gtm-loader"
-          src={`https://www.googletagmanager.com/gtm.js?id=${GTM_ID}`}
+          id="ga4-loader"
+          src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`}
           strategy="afterInteractive"
         />
       </body>
