@@ -116,3 +116,10 @@ dialog{background:var(--paper);color:var(--ink);border:1px solid var(--line);wid
 .brew-instructions li::marker{color:var(--red);font-weight:bold}
 @media(max-width:850px){.brew-cards{grid-template-columns:1fr}}
 @media(max-width:650px){.brew-cover{grid-template-columns:1fr}.brew-card{grid-template-columns:minmax(63px,.28fr) minmax(0,1fr)}}
+footer .footer{display:grid;grid-template-columns:auto 1fr;align-items:start;gap:1rem 2.5rem}
+.footer-company p,.footer-bottom p{margin:0 0 .3rem;font-size:.92rem;line-height:1.5}
+.footer-name{font-weight:700;letter-spacing:.02em}
+.footer a{color:inherit}
+.footer-bottom{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.18);padding-top:.85rem}
+.footer-bottom p{font-size:.85rem}
+@media(max-width:610px){footer .footer{grid-template-columns:1fr}}

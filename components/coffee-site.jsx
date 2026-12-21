@@ -137,7 +137,7 @@ export function CoffeeSite() {
             <div className="gift-footer">
               <p>{t('giftNote')}</p>
               <div className="gift-actions">
-                <a className="button" href="mailto:admin@elyscoffee.vn?subject=Co%20Hai%20Phin%20coffee%20gifts%20-%20where%20to%20buy">{t('giftBuy')}</a>
+                <a className="button" href="mailto:info@vietspecialtycoffee.com?subject=Co%20Hai%20Phin%20coffee%20gifts%20-%20where%20to%20buy">{t('giftBuy')}</a>
                 <a className="button gift-secondary" href="#cach-pha">{t('giftBrew')}</a>
               </div>
             </div>
@@ -246,10 +246,24 @@ export function CoffeeSite() {
         </section>
         <section className="contact" id="lien-he"><div className="wrap contact-grid">
           <div><h2>{t('contactTitle')}</h2><p>{t('contactBody')}</p></div>
-          <a className="button email" href="mailto:admin@elyscoffee.vn">{t('email')}</a>
+          <a className="button email" href="mailto:info@vietspecialtycoffee.com">{t('email')}</a>
         </div></section>
       </main>
-      <footer><div className="wrap footer"><img src="/assets/Logo_Kem.svg" width="82" height="53" alt="Cô Hai Phin Coffee" /><p>FNB Vietnam Service JSC</p><a href="mailto:admin@elyscoffee.vn">admin@elyscoffee.vn</a></div></footer>
+      <footer><div className="wrap footer">
+        <img src="/assets/Logo_Kem.svg" width="82" height="53" alt="Cô Hai Phin Coffee" />
+        <div className="footer-company">
+          <p className="footer-name">CÔNG TY CỔ PHẦN DỊCH VỤ FNB VIỆT NAM</p>
+          <p>{t('footerTax')}</p>
+          <p>{t('footerAddress')}: <span>96 Đường số 6, Phường Bình Trưng, Thành phố Hồ Chí Minh, Việt Nam</span></p>
+          <p>{t('footerPhone')}: <a href="tel:+84968099119">0968 099 119</a></p>
+          <p>Email: <a href="mailto:info@vietspecialtycoffee.com">info@vietspecialtycoffee.com</a></p>
+          <p>{t('footerHours')}</p>
+        </div>
+        <div className="footer-bottom">
+          <p>{t('footerBrands')}: <a href="https://hapiicoffee.com.vn/">HAPII</a> · <a href="https://elyscoffee.vn/">ELYS COFFEE</a> · <a href="https://moncha.vn/">MONCHA</a> · <span>Cô Hai Phin</span> · <a href="https://www.vietspecialtycoffee.vn/">VietSpecialty</a></p>
+          <p>{t('footerCopyright')}</p>
+        </div>
+      </div></footer>
       <ProductDialog dialogRef={dialogRef} product={selected} text={t} localized={localized} />
     </>
   );
