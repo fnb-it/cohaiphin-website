@@ -3,10 +3,31 @@ import './globals.css';
 
 const GA_ID = 'G-Z4P9GCR7H4';
 
+const TITLE = 'Cô Hai Phin Coffee — Một ly phin, một chuyện Việt';
+const DESCRIPTION = 'Khám phá cà phê Việt cùng Cô Hai Phin.';
+const SHARE_IMAGE = '/assets/lon-sua-da.jpg';
+
 export const metadata = {
-  title: 'Cô Hai Phin Coffee — Một ly phin, một chuyện Việt',
-  description: 'Khám phá cà phê Việt cùng Cô Hai Phin.',
+  metadataBase: new URL('https://cohaiphin.com'),
+  title: TITLE,
+  description: DESCRIPTION,
   icons: { icon: '/assets/Logo_Do.svg' },
+  alternates: { canonical: '/' },
+  openGraph: {
+    type: 'website',
+    url: '/',
+    siteName: 'Cô Hai Phin Coffee',
+    locale: 'vi_VN',
+    title: TITLE,
+    description: DESCRIPTION,
+    images: [{ url: SHARE_IMAGE, width: 1536, height: 1024, alt: 'Cô Hai Phin Coffee' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: TITLE,
+    description: DESCRIPTION,
+    images: [SHARE_IMAGE],
+  },
 };
 
 export const viewport = { themeColor: '#2d1b15' };
